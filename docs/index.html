@@ -368,7 +368,7 @@ const FZ=c=>'FLZ:powershell.exe -NoProfile -Command "'+c+'"',EA=' -ErrorAction S
 ck('autounattend-cleanup-old-components',SU,G6,['Anciennes versions des composants','Old component versions'],["Libère de la place dans le dossier WinSxS. Peut prendre plusieurs minutes.","Frees up space in the WinSxS folder. Can take several minutes."],'FLZ:dism.exe /online /cleanup-image /startcomponentcleanup');
 ck('autounattend-cleanup-update-downloads',SU,G6,['Mises à jour téléchargées','Downloaded updates'],["Supprime les fichiers déjà installés de Windows Update.","Deletes Windows Update files that are already installed."],FZ("Stop-Service wuauserv,bits -Force"+EA+"; Remove-Item C:\\Windows\\SoftwareDistribution\\Download\\* -Recurse -Force"+EA));
 ck('autounattend-cleanup-servicing-logs',SU,G6,['Journaux archivés','Archived logs'],["Supprime les vieux journaux de maintenance compressés.","Deletes old compressed servicing logs."],FZ("Remove-Item C:\\Windows\\Logs\\CBS\\*.cab,C:\\Windows\\Logs\\CBS\\CbsPersist* -Force"+EA));
-ck('autounattend-cleanup-temp-files',SU,G6,['Fichiers temporaires','Temporary files'],["Garde ceux des logiciels en cours d'installation.","Keeps those of apps being installed."],FZ("Remove-Item $env:TEMP\\*,C:\\Windows\\Temp\\* -Exclude WinGet*,wh_*,choco*,*.exe,*.msi -Recurse -Force"+EA));
+ck('autounattend-cleanup-temp-files',SU,G6,['Fichiers temporaires','Temporary files'],["Fait avant l'installation des logiciels externes.","Done before external apps are installed."],FZ("Remove-Item $env:TEMP\\*,C:\\Windows\\Temp\\* -Exclude WinGet*,wh_*,choco*,*.exe,*.msi -Recurse -Force"+EA));
 ck('autounattend-cleanup-crash-reports',SU,G6,["Rapports d'erreur",'Crash reports'],["Supprime les rapports de plantage en attente.","Deletes pending crash reports."],FZ("Remove-Item C:\\ProgramData\\Microsoft\\Windows\\WER\\Report*\\* -Recurse -Force"+EA));
 const GQ=['Vos installateurs','Your Installers'];
 tx('autounattend-own-installers',SU,GQ,['Programmes à installer','Programs to install'],["Mettez les fichiers .exe ou .msi dans un dossier « Installers » à la racine de la clé USB, puis écrivez ici un nom de fichier par ligne, suivi de son option silencieuse. Ça marche sans Internet. Exemple : monlogiciel.exe /S","Put the .exe or .msi files in an “Installers” folder at the root of the USB drive, then write one file name per line here, followed by its silent option. Works without Internet. Example: myapp.exe /S"],{ty:'area',re:"^(?!'@)(?![\\s\\S]*\\n'@)[\\s\\S]*\\.(?:exe|msi)[\\s\\S]*$"});
@@ -522,7 +522,7 @@ function cmdsFor(){
  if(on)files['OneNoteRemoval.ps1']=ONENOTE;
  if(ap.some(k=>['Microsoft.GamingApp','Microsoft.XboxGamingOverlay','Microsoft.XboxGameOverlay'].includes(k)))files['XboxFix.ps1']='function Write-Log { param([string]$Message,[string]$Level) }\n$packages = @('+ap.map(a=>"'"+a+"'").join(',')+')\n'+D.sc.xbox;
  const apps=[];D.e.forEach(a=>{if(!st['e:'+a.id])return;if(a.cmd&&!a.m)out.push(a.cmd);else if(a.g==='Navigateurs')apps.unshift(a);else apps.push(a)});ex.w.forEach(w=>apps.push({n:w,w:w}));
- if(eff('autounattend-netfx3'))apps.unshift({n:'.NET Framework 3.5',cmd:NFX});
+ if(eff('autounattend-netfx3'))apps.push({n:'.NET Framework 3.5',cmd:NFX});
  if(eff('autounattend-keep-removed')&&ap.length)ps.push(keepPs(ap));
  {const w=wallPs();if(w)ps.push(w)}
  {const n=tv('autounattend-user-folders-label');if(n)ps.push("$wh = 'user-folders'\n$n = "+sq(n)+'\n'+KFL)}
@@ -534,9 +534,9 @@ function cmdsFor(){
  {const u=tv('autounattend-user-script-user').trim();if(u)files['UserLogon.ps1']=u+'\n'}
  const fk=Object.keys(files),xf=Object.keys(ex.files);
  if(fk.length||xf.length){out.unshift(EXC);
-  fk.forEach(k=>out.push(PSX+'-File "'+SD+k+'"'))}
+  fk.forEach(k=>{if(k!=='InstallApps.ps1')out.push(PSX+'-File "'+SD+k+'"')})}
  out.push(...ex.cmds);if(ex.cmds.some(c=>/powercfg \/set(?:ac|dc)valueindex/i.test(c)))out.push('powercfg /setactive SCHEME_CURRENT');
- out.unshift(...f0);out.push(...fz);
+ out.unshift(...f0);out.push(...fz);if(files['InstallApps.ps1'])out.push(PSX+'-File "'+SD+'InstallApps.ps1"');
  ex.sp.forEach(z=>{if(!sp.includes(z))sp.push(z)});
  if(tv('autounattend-own-installers').trim()){files['CopyInstallers.ps1']=OWN1+'\n';sp.push(PSX+'-File "'+SD+'CopyInstallers.ps1"')}
  {const u=eff('autounattend-disk')?partPs():'';if(u){files['Partitions.ps1']=u+'\n';sp.push(PSX+'-File "'+SD+'Partitions.ps1"')}}
