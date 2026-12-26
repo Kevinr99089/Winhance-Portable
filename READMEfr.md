@@ -1,10 +1,12 @@
 <div align="center">
 
+<img src="docs/Winhanceport.png" alt="Logo de Winhance Portable" width="180">
+
 # Winhance Portable
 
 **Créez un `autounattend.xml` pour Windows depuis n'importe quel appareil, directement dans votre navigateur.**
 
-[🇬🇧 English](README.md) · [🇫🇷 Français](REAMEfr.md)
+[🇬🇧 English](README.md) · [🇫🇷 Français](READMEfr.md)
 
 🌐 **[Ouvrir Winhance Portable](https://kevinr99089.github.io/Winhance-Portable/)**
 
@@ -14,69 +16,90 @@
 
 ## Qu'est-ce que Winhance Portable ?
 
-Winhance Portable est une page HTML unique et autonome qui prolonge l'idée de [Winhance](https://github.com/memstechtips/Winhance) pour la rendre accessible sur davantage d'appareils. Ouvrez-la sur un téléphone, une tablette ou un ordinateur, choisissez les réglages Windows, les applications et les ajustements souhaités, et elle génère un fichier `autounattend.xml` pour une installation de Windows sans intervention.
+Winhance Portable est une page HTML unique et autonome qui prolonge l'idée de [Winhance](https://github.com/memstechtips/Winhance) sur davantage d'appareils. Ouvrez-la sur un téléphone, une tablette ou un ordinateur, choisissez vos réglages Windows et vos applications, puis téléchargez le résultat :
 
-**Rien n'est exécuté sur l'appareil où vous ouvrez la page.** Elle fabrique uniquement un fichier XML. Les actions ont lieu plus tard, au premier démarrage de Windows, lorsque ce fichier est utilisé comme `autounattend.xml`.
+- un fichier `autounattend.xml`, pour une nouvelle installation de Windows ;
+- un fichier `.bat` ou `.ps1`, pour un PC où Windows est déjà installé.
+
+**Rien n'est exécuté sur l'appareil où vous ouvrez la page.** Elle fabrique uniquement un fichier. Les changements ont lieu plus tard, quand vous installez Windows avec le XML ou quand vous lancez vous-même le script.
 
 ## Pourquoi Winhance Portable ?
 
 Winhance est un excellent outil, mais il fonctionne sous Windows. Winhance Portable permet de préparer le même type de configuration depuis n'importe où :
 
 - **Tous les appareils** : Android, iOS, tablette, Linux, macOS ou Windows. Un navigateur récent suffit.
-- **Interface pensée pour le mobile** : grandes zones tactiles, navigation par dock en bas d'écran, prise en charge des zones sûres.
-- **Aucune installation, aucun backend** : c'est une page `.html` statique unique, hébergée sur GitHub Pages, utilisable directement depuis votre navigateur. Vous pouvez aussi enregistrer le fichier et l'utiliser hors ligne.
+- **Pensé d'abord pour le téléphone** : grandes zones tactiles, barre flottante en bas de l'écran et catégories en tuiles.
+- **Aucune installation, aucun serveur** : c'est une seule page `.html`, hébergée sur GitHub Pages. Vous pouvez aussi l'enregistrer et l'utiliser hors ligne.
 - **Confidentialité** : vos choix restent dans le stockage local de votre navigateur et ne sont jamais envoyés ailleurs.
 
 ## Fonctionnalités
 
-- **Plus de 700 options** réparties sur 12 onglets, avec une recherche instantanée sur l'ensemble.
-- **Applications et fonctionnalités Windows** : retrait des applications intégrées, des capacités Windows et des fonctionnalités facultatives.
-- **Logiciels externes** : installation via `winget` (ou le Store, Chocolatey ou un téléchargement direct pour quelques-uns), avec en plus des **logiciels tiers absents de Winhance**, comme Bitwarden, NordPass, qBittorrent, Signal, Docker Desktop, CPU-Z, GPU-Z, HWMonitor, OCCT, CrystalDiskMark, MSI Afterburner, balenaEtcher, TranslucentTB, Plex, Logitech G HUB, SteelSeries GG et Corsair iCUE.
-- **Optimisations** : Confidentialité & Sécurité (dont les fonctions d'IA de Windows, Edge et Office), Alimentation (valeurs sur secteur et sur batterie), Jeux et Performances, Mise à jour, Notifications et Son.
-- **Personnalisations** : thème Windows, barre des tâches, menu Démarrer et Explorateur.
-- **Préréglages en un geste** pour l'onglet courant ou pour tous les onglets :
-  - **Recommandé Winhance** : les choix suggérés par Winhance.
-  - **Défaut Windows** : retour aux valeurs d'origine de Windows.
-- **Import** d'un fichier `.winhance` ou XML existant pour repartir de celui-ci.
-- **Export** du résultat : téléchargement du `.xml`, copie ou sélection du texte.
-- **Interface bilingue** (français et anglais), détectée automatiquement selon la langue de l'appareil.
+- **Plus de 850 options** réparties en 4 familles, avec une recherche instantanée. Touchez un résultat pour aller directement à l'option.
+- **Mode guidé** : une visite facultative, étape par étape, pour les débutants.
+- **Applications et fonctionnalités Windows** : gardez ou retirez les applications intégrées, les capacités et les fonctionnalités facultatives.
+- **Logiciels externes** : plus de 220 programmes, installés avec `winget`, et pour quelques-uns avec le Microsoft Store, Chocolatey ou un téléchargement direct.
+- **Des ajouts absents de Winhance**, comme Bitwarden, NordPass, Signal, Docker Desktop, CPU-Z, GPU-Z, HWMonitor, OCCT, CrystalDiskMark, balenaEtcher, TranslucentTB, Logitech G HUB, SteelSeries GG et Corsair iCUE. Ils sont signalés par un astérisque rouge dans la page.
+- **Optimisations** : confidentialité et sécurité (dont les fonctions d'IA de Windows, Edge et Office), alimentation (sur secteur et sur batterie), jeux, mises à jour, notifications et son.
+- **Personnalisation** : thème, barre des tâches, menu Démarrer, Explorateur, menu contextuel, heure, région et langue.
+- **Installation de Windows** : édition et clé de produit, écrans de première configuration, comptes, partitionnement du disque, nom de l'ordinateur, vos propres installateurs et scripts PowerShell.
+- **Préréglages** pour une catégorie ou pour toutes : **Recommandé Winhance** ou **Défaut Windows**.
+- **Import** d'un fichier `.winhance` ou XML pour repartir de celui-ci. Les commandes et scripts que la page ne sait pas afficher sont conservés, et vous pouvez décocher ceux dont vous ne voulez pas.
+- **Profils** : enregistrez plusieurs configurations dans votre navigateur.
+- **Interface en français et en anglais**, choisie selon la langue de l'appareil.
 - **Thèmes clair et sombre** qui suivent le réglage du système.
 
 ## Utilisation
 
-1. Ouvrez [Winhance Portable](https://kevinr99089.github.io/Winhance-Portable/) dans votre navigateur (ou ouvrez une copie enregistrée du fichier HTML).
-2. Parcourez les groupes (**Logiciels & Apps**, **Optimisations**, **Personnalisations**) et leurs onglets, ou utilisez la barre de recherche.
+1. Ouvrez [Winhance Portable](https://kevinr99089.github.io/Winhance-Portable/), ou une copie enregistrée de la page.
+2. Choisissez une famille dans la barre du bas (**Logiciels**, **Optimiser**, **Personnaliser**, **Installer**), puis une catégorie dans les tuiles. Vous pouvez aussi utiliser la recherche, ou lancer le **Mode guidé** depuis le menu.
 3. Faites vos choix :
-   - **Apps Windows** : case cochée = retirée.
-   - **Apps externes** : case cochée = installée.
-   - **Réglages** : utilisez l'interrupteur pour Activé/Désactivé, ou choisissez une option dans la liste.
-4. Appliquez éventuellement un préréglage (**Recommandé Winhance** ou **Défaut Windows**) depuis la barre du bas ou le menu.
-5. Ouvrez le panneau **XML**, puis téléchargez ou copiez l'`autounattend.xml` généré.
-6. Utilisez-le avec votre support d'installation de Windows ou votre procédure de déploiement.
+   - **Applications Windows** : cochée = conservée, décochée = retirée.
+   - **Logiciels externes** : coché = installé, décoché = rien n'est installé.
+   - **Réglages** : utilisez l'interrupteur ou choisissez une option dans la liste. Un repère bleu signale ce que vous avez modifié.
+4. Ouvrez le **Menu**, touchez **Télécharger** et choisissez un format :
 
-> Décocher une app ne fait jamais l'inverse : une app Windows décochée est laissée telle quelle (jamais réinstallée), et une app externe décochée n'est simplement pas installée (jamais désinstallée).
+| Fichier | Quand l'utiliser | Comment |
+| --- | --- | --- |
+| `autounattend.xml` | Nouvelle installation de Windows | Placez-le à la racine de votre clé USB d'installation de Windows, puis démarrez le PC dessus |
+| `WinHance-Apply.bat` (recommandé) | Windows déjà installé | Double-clic |
+| `WinHance-Apply.ps1` | Windows déjà installé | Clic droit, puis exécuter avec PowerShell |
 
-## Les onglets en un coup d'œil
+Les fichiers `.bat` et `.ps1` demandent les droits d'administrateur et une confirmation. Ils ignorent tout ce qui n'a de sens que pendant l'installation, comme les disques, les comptes, l'édition et les écrans de première configuration. Windows peut afficher un avertissement au lancement, car ils ne sont pas signés.
 
-| Groupe | Onglets |
+## Les catégories en un coup d'œil
+
+| Famille | Catégories |
 | --- | --- |
-| Logiciels & Apps | Applications et fonctionnalités Windows · Logiciels externes |
-| Optimisations | Confidentialité & Sécurité · Alimentation · Jeux et Performances · Mise à jour · Notifications · Son |
-| Personnalisations | Thème Windows · Barre des tâches · Menu Démarrer · Explorateur |
+| Logiciels | Applications et fonctionnalités Windows, Logiciels externes |
+| Optimiser | Confidentialité & Sécurité, Alimentation, Jeux et Performances, Mise à jour, Notifications, Son |
+| Personnaliser | Thème Windows, Barre des tâches, Menu Démarrer, Explorateur, Menu contextuel, Heure, région et langue |
+| Installer | Windows, Écrans, Compte, Disque, Ordinateur, Nettoyage, Programmes, Scripts |
 
 ## À savoir
 
-- Le fichier généré **ne gère ni les disques ni les comptes**.
-- Les réglages utilisateur (HKCU) s'appliquent au **premier compte qui se connecte**.
-- Les apps `winget`, le raccourci Winhance et la recherche de mises à jour **demandent une connexion réseau**.
-- Un réglage sans valeur d'origine connue (les actions de nettoyage, par exemple) n'est pas modifié par **Défaut Windows**.
-- Lors de l'import d'un fichier, les parties non gérées par cette page (scripts, services, tâches) sont ignorées.
-- **Testez toujours dans une machine virtuelle avant une vraie machine.** Ces ajustements modifient des réglages profonds du système.
+> [!WARNING]
+> Les options de disque de la famille **Installer** effacent tout le disque choisi, sans demander. Rien n'est effacé si vous ne les activez pas.
+
+> [!IMPORTANT]
+> Les mots de passe et les clés de produit sont écrits en clair dans le fichier généré. Ne le partagez pas.
+
+- **Testez toujours dans une machine virtuelle avant un vrai PC.** Ces ajustements modifient des réglages profonds du système.
+- Seuls les réglages que vous modifiez sont ajoutés au fichier, sauf quelques-uns dont la valeur d'origine dépend du PC, de la région ou de la version de Windows.
+- **Défaut Windows** retire vos choix du fichier. Sur un PC déjà modifié, les fichiers `.bat` et `.ps1` ne remettent donc pas les valeurs d'origine.
+- Par défaut, le XML sélectionne Windows Famille avec une clé générique, qui n'active pas Windows, et accepte le contrat de licence. Les deux se changent dans **Installer**.
+- Les réglages utilisateur (HKCU) s'appliquent au **premier compte qui se connecte**, ou au compte qui lance le script.
+- L'installation des logiciels externes demande une connexion Internet et App Installer (`winget`). La page vous prévient si vous l'avez retiré.
 
 ## Crédits
 
-Winhance Portable s'inspire de [Winhance](https://github.com/memstechtips/Winhance) de memstechtips, dont il est un prolongement. Il s'agit d'un projet indépendant, sans affiliation ni approbation de l'auteur original ou de Microsoft.
+Winhance Portable s'inspire de [Winhance](https://github.com/memstechtips/Winhance) ([winhance.net](https://winhance.net/index.html)) de memstechtips, et en réutilise des parties. Il s'agit d'un projet indépendant, sans affiliation ni approbation de l'auteur original ou de Microsoft.
+
+Réalisé avec l'aide d'une IA (Claude). Conçu et dirigé par moi.
+
+## Licence
+
+Les parties originales de ce projet sont sous licence MIT. Les parties issues de Winhance restent sous [PolyForm Shield License 1.0.0](https://polyformproject.org/licenses/shield/1.0.0/). Les détails sont dans [LICENCE.md](LICENCE.md).
 
 ## Avertissement
 
-Cet outil est fourni tel quel, sans aucune garantie. Vous êtes responsable de la configuration que vous générez et de son test avant tout déploiement.
+Cet outil est fourni tel quel, sans aucune garantie. Vous êtes responsable de la configuration que vous générez et de son test avant de l'utiliser.
