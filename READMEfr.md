@@ -43,7 +43,7 @@ Winhance est un excellent outil, mais il fonctionne sous Windows. Winhance Porta
 - **Personnalisation** : thème, barre des tâches, menu Démarrer, Explorateur, menu contextuel, heure, région et langue.
 - **Installation de Windows** : édition et clé de produit, écrans de première configuration, comptes, partitionnement du disque, nom de l'ordinateur, vos propres installateurs et scripts PowerShell.
 - **Préréglages** pour une catégorie ou pour toutes : **Recommandé Winhance** ou **Défaut Windows**.
-- **Import** d'un fichier `.winhance` ou XML pour repartir de celui-ci. Les commandes et scripts que la page ne sait pas afficher sont conservés, et vous pouvez décocher ceux dont vous ne voulez pas.
+- **Import** d'un fichier `.winhance`, `.xml`, `.bat` ou `.ps1` pour repartir de celui-ci : la page reconnaît le type toute seule. Pour les `.bat` et `.ps1`, seuls ceux créés avec WinHance Portable sont pris en charge, et ils ne contiennent pas les options propres à l'installation de Windows. Les commandes et scripts que la page ne sait pas afficher sont conservés, et vous pouvez décocher ceux dont vous ne voulez pas.
 - **Profils** : enregistrez plusieurs configurations dans votre navigateur.
 - **Interface en français et en anglais**, choisie selon la langue de l'appareil.
 - **Thèmes clair et sombre** qui suivent le réglage du système.

@@ -43,7 +43,7 @@ Winhance is a great tool, but it runs on Windows. Winhance Portable lets you pre
 - **Customization**: theme, taskbar, Start menu, File Explorer, context menu, time, region and language.
 - **Windows setup**: edition and product key, first-run screens, accounts, disk partitioning, computer name, your own installers and PowerShell scripts.
 - **Presets** for one category or for all of them: **Winhance recommended** or **Windows default**.
-- **Import** a `.winhance` or XML file to continue from it. Commands and scripts the page cannot display are kept, and you can untick the ones you do not want.
+- **Import** a `.winhance`, `.xml`, `.bat` or `.ps1` file to continue from it: the page detects the type by itself. For `.bat` and `.ps1`, only files made with WinHance Portable are supported, and they do not contain the options that only apply during Windows setup. Commands and scripts the page cannot display are kept, and you can untick the ones you do not want.
 - **Profiles**: save several configurations in your browser.
 - **French and English interface**, chosen from the device language.
 - **Light and dark themes** that follow the system setting.
