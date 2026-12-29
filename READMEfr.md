@@ -34,7 +34,7 @@ Winhance est un excellent outil, mais il fonctionne sous Windows. Winhance Porta
 
 ## Fonctionnalités
 
-- **Plus de 850 options** réparties en 4 familles, avec une recherche instantanée. Touchez un résultat pour aller directement à l'option.
+- **Plus de 900 options** réparties en 4 familles, avec une recherche instantanée. Touchez un résultat pour aller directement à l'option. Celles qui dépendent d'un autre réglage s'affichent en grisé, sous le réglage qui les débloque.
 - **Mode guidé** : une visite facultative, étape par étape, pour les débutants.
 - **Applications et fonctionnalités Windows** : gardez ou retirez les applications intégrées et les capacités, et activez ou retirez des fonctionnalités comme Hyper-V, le Bac à sable ou WSL.
 - **Logiciels externes** : plus de 220 programmes, installés avec `winget`, et pour quelques-uns avec le Microsoft Store, Chocolatey ou un téléchargement direct.

@@ -34,7 +34,7 @@ Winhance is a great tool, but it runs on Windows. Winhance Portable lets you pre
 
 ## Features
 
-- **More than 850 options** in 4 families, with instant search. Tap a result to go straight to the option.
+- **More than 900 options** in 4 families, with instant search. Tap a result to go straight to the option. Options that depend on another setting appear greyed out, below the setting that unlocks them.
 - **Guided mode**: an optional step-by-step tour for first-time users.
 - **Windows apps & features**: keep or remove built-in apps and capabilities, and turn on or remove features such as Hyper-V, Windows Sandbox or WSL.
 - **External software**: more than 220 programs, installed through `winget`, with the Microsoft Store, Chocolatey or a direct download for a few of them.
