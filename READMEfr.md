@@ -34,11 +34,13 @@ Winhance est un excellent outil, mais il fonctionne sous Windows. Winhance Porta
 
 ## Fonctionnalités
 
-- **Plus de 850 options** réparties en 4 familles, avec une recherche instantanée. Touchez un résultat pour aller directement à l'option.
+- **Plus de 900 options** réparties en 4 familles, avec une recherche instantanée. Touchez un résultat pour aller directement à l'option.
 - **Mode guidé** : une visite facultative, étape par étape, pour les débutants.
 - **Applications et fonctionnalités Windows** : gardez ou retirez les applications intégrées, les capacités et les fonctionnalités facultatives.
 - **Logiciels externes** : plus de 220 programmes, installés avec `winget`, et pour quelques-uns avec le Microsoft Store, Chocolatey ou un téléchargement direct.
 - **Des ajouts absents de Winhance**, comme Bitwarden, NordPass, Signal, Docker Desktop, CPU-Z, GPU-Z, HWMonitor, OCCT, CrystalDiskMark, balenaEtcher, TranslucentTB, Logitech G HUB, SteelSeries GG et Corsair iCUE. Ils sont signalés par un astérisque rouge dans la page.
+- **Des réglages absents de Winhance**, eux aussi : une sélection issue de [WinUtil](https://github.com/ChrisTitusTech/winutil), et des réglages de confidentialité qui bloquent l'accès des applications à vos données personnelles, limitent la synchronisation et réduisent ce qu'Edge envoie. Ils portent le même astérisque rouge.
+- **Des descriptions claires** : quand ce n'est pas évident, le texte dit ce que bloque un réglage désactivé ou activé.
 - **Optimisations** : confidentialité et sécurité (dont les fonctions d'IA de Windows, Edge et Office), alimentation (sur secteur et sur batterie), jeux, mises à jour, notifications et son.
 - **Personnalisation** : thème, barre des tâches, menu Démarrer, Explorateur, menu contextuel, heure, région et langue.
 - **Installation de Windows** : édition et clé de produit, écrans de première configuration, comptes, partitionnement du disque, nom de l'ordinateur, vos propres installateurs et scripts PowerShell.
@@ -92,13 +94,13 @@ Les fichiers `.bat` et `.ps1` demandent les droits d'administrateur et une confi
 
 ## Crédits
 
-Winhance Portable s'inspire de [Winhance](https://github.com/memstechtips/Winhance) ([winhance.net](https://winhance.net/index.html)) de memstechtips, et en réutilise des parties. Il s'agit d'un projet indépendant, sans affiliation ni approbation de l'auteur original ou de Microsoft.
+Winhance Portable s'inspire de [Winhance](https://github.com/memstechtips/Winhance) ([winhance.net](https://winhance.net/index.html)) de memstechtips, et en réutilise des parties. Certains réglages viennent de [WinUtil](https://github.com/ChrisTitusTech/winutil) de Chris Titus Tech. Il s'agit d'un projet indépendant, sans affiliation ni approbation des auteurs originaux ou de Microsoft.
 
 Réalisé avec l'aide d'une IA (Claude). Conçu et dirigé par moi.
 
 ## Licence
 
-Les parties originales de ce projet sont sous licence MIT. Les parties issues de Winhance restent sous [PolyForm Shield License 1.0.0](https://polyformproject.org/licenses/shield/1.0.0/). Les détails sont dans [LICENCE.md](LICENCE.md).
+Les parties originales de ce projet sont sous licence MIT. Les parties issues de Winhance restent sous [PolyForm Shield License 1.0.0](https://polyformproject.org/licenses/shield/1.0.0/), et celles issues de WinUtil sous sa licence MIT. Les détails sont dans [LICENCE.md](LICENCE.md).
 
 ## Avertissement
 

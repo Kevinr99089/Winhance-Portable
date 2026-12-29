@@ -34,11 +34,13 @@ Winhance is a great tool, but it runs on Windows. Winhance Portable lets you pre
 
 ## Features
 
-- **More than 850 options** in 4 families, with instant search. Tap a result to go straight to the option.
+- **More than 900 options** in 4 families, with instant search. Tap a result to go straight to the option.
 - **Guided mode**: an optional step-by-step tour for first-time users.
 - **Windows apps & features**: keep or remove built-in apps, capabilities and optional features.
 - **External software**: more than 220 programs, installed through `winget`, with the Microsoft Store, Chocolatey or a direct download for a few of them.
 - **Additions that are not in Winhance**, such as Bitwarden, NordPass, Signal, Docker Desktop, CPU-Z, GPU-Z, HWMonitor, OCCT, CrystalDiskMark, balenaEtcher, TranslucentTB, Logitech G HUB, SteelSeries GG and Corsair iCUE. They are marked with a red asterisk on the page.
+- **Settings that are not in Winhance** either: a selection from [WinUtil](https://github.com/ChrisTitusTech/winutil), and privacy settings that block app access to your personal data, limit sync and reduce what Edge sends. They have the same red asterisk.
+- **Clear descriptions**: when it is not obvious, the text says what turning a setting off or on blocks.
 - **Optimizations**: privacy and security (including the AI features of Windows, Edge and Office), power (plugged in and on battery), gaming, updates, notifications and sound.
 - **Customization**: theme, taskbar, Start menu, File Explorer, context menu, time, region and language.
 - **Windows setup**: edition and product key, first-run screens, accounts, disk partitioning, computer name, your own installers and PowerShell scripts.
@@ -92,13 +94,13 @@ The `.bat` and `.ps1` files ask for administrator rights and a confirmation. The
 
 ## Credits
 
-Winhance Portable is inspired by [Winhance](https://github.com/memstechtips/Winhance) ([winhance.net](https://winhance.net/index.html)) by memstechtips, and reuses parts of it. This is an independent project, not affiliated with or endorsed by the original author or Microsoft.
+Winhance Portable is inspired by [Winhance](https://github.com/memstechtips/Winhance) ([winhance.net](https://winhance.net/index.html)) by memstechtips, and reuses parts of it. Some settings come from [WinUtil](https://github.com/ChrisTitusTech/winutil) by Chris Titus Tech. This is an independent project, not affiliated with or endorsed by the original authors or Microsoft.
 
 AI-assisted (by Claude). Designed and directed by me.
 
 ## License
 
-The original parts of this project are under the MIT License. The parts that come from Winhance remain under the [PolyForm Shield License 1.0.0](https://polyformproject.org/licenses/shield/1.0.0/). See [LICENCE.md](LICENCE.md) for details.
+The original parts of this project are under the MIT License. The parts that come from Winhance remain under the [PolyForm Shield License 1.0.0](https://polyformproject.org/licenses/shield/1.0.0/), and those that come from WinUtil under its MIT License. See [LICENCE.md](LICENCE.md) for details.
 
 ## Disclaimer
 
