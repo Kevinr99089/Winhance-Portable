@@ -34,9 +34,9 @@ Winhance is a great tool, but it runs on Windows. Winhance Portable lets you pre
 
 ## Features
 
-- **More than 900 options** in 4 families, with instant search. Tap a result to go straight to the option.
+- **More than 850 options** in 4 families, with instant search. Tap a result to go straight to the option.
 - **Guided mode**: an optional step-by-step tour for first-time users.
-- **Windows apps & features**: keep or remove built-in apps, capabilities and optional features.
+- **Windows apps & features**: keep or remove built-in apps and capabilities, and turn on or remove features such as Hyper-V, Windows Sandbox or WSL.
 - **External software**: more than 220 programs, installed through `winget`, with the Microsoft Store, Chocolatey or a direct download for a few of them.
 - **Additions that are not in Winhance**, such as Bitwarden, NordPass, Signal, Docker Desktop, CPU-Z, GPU-Z, HWMonitor, OCCT, CrystalDiskMark, balenaEtcher, TranslucentTB, Logitech G HUB, SteelSeries GG and Corsair iCUE. They are marked with a red asterisk on the page.
 - **Settings that are not in Winhance** either: a selection from [WinUtil](https://github.com/ChrisTitusTech/winutil), and privacy settings that block app access to your personal data, limit sync and reduce what Edge sends. They have the same red asterisk.
@@ -56,6 +56,7 @@ Winhance is a great tool, but it runs on Windows. Winhance Portable lets you pre
 2. Pick a family in the bottom bar (**Software**, **Optimize**, **Customize**, **Setup**), then a category in the tiles. You can also use the search, or start **Guided mode** from the menu.
 3. Make your choices:
    - **Windows apps**: checked = kept, unchecked = removed.
+   - **Windows features**: choose **Unchanged**, **Turn on** or **Remove** from the list.
    - **External software**: checked = installed, unchecked = nothing is installed.
    - **Settings**: use the switch, or pick an option from the list. A blue marker shows what you changed.
 4. Open the **Menu**, tap **Download** and choose a format:

@@ -34,9 +34,9 @@ Winhance est un excellent outil, mais il fonctionne sous Windows. Winhance Porta
 
 ## Fonctionnalités
 
-- **Plus de 900 options** réparties en 4 familles, avec une recherche instantanée. Touchez un résultat pour aller directement à l'option.
+- **Plus de 850 options** réparties en 4 familles, avec une recherche instantanée. Touchez un résultat pour aller directement à l'option.
 - **Mode guidé** : une visite facultative, étape par étape, pour les débutants.
-- **Applications et fonctionnalités Windows** : gardez ou retirez les applications intégrées, les capacités et les fonctionnalités facultatives.
+- **Applications et fonctionnalités Windows** : gardez ou retirez les applications intégrées et les capacités, et activez ou retirez des fonctionnalités comme Hyper-V, le Bac à sable ou WSL.
 - **Logiciels externes** : plus de 220 programmes, installés avec `winget`, et pour quelques-uns avec le Microsoft Store, Chocolatey ou un téléchargement direct.
 - **Des ajouts absents de Winhance**, comme Bitwarden, NordPass, Signal, Docker Desktop, CPU-Z, GPU-Z, HWMonitor, OCCT, CrystalDiskMark, balenaEtcher, TranslucentTB, Logitech G HUB, SteelSeries GG et Corsair iCUE. Ils sont signalés par un astérisque rouge dans la page.
 - **Des réglages absents de Winhance**, eux aussi : une sélection issue de [WinUtil](https://github.com/ChrisTitusTech/winutil), et des réglages de confidentialité qui bloquent l'accès des applications à vos données personnelles, limitent la synchronisation et réduisent ce qu'Edge envoie. Ils portent le même astérisque rouge.
@@ -56,6 +56,7 @@ Winhance est un excellent outil, mais il fonctionne sous Windows. Winhance Porta
 2. Choisissez une famille dans la barre du bas (**Logiciels**, **Optimiser**, **Personnaliser**, **Installer**), puis une catégorie dans les tuiles. Vous pouvez aussi utiliser la recherche, ou lancer le **Mode guidé** depuis le menu.
 3. Faites vos choix :
    - **Applications Windows** : cochée = conservée, décochée = retirée.
+   - **Fonctionnalités de Windows** : choisissez **Inchangé**, **Activer** ou **Retirer** dans la liste.
    - **Logiciels externes** : coché = installé, décoché = rien n'est installé.
    - **Réglages** : utilisez l'interrupteur ou choisissez une option dans la liste. Un repère bleu signale ce que vous avez modifié.
 4. Ouvrez le **Menu**, touchez **Télécharger** et choisissez un format :
