@@ -46,7 +46,7 @@ Winhance is a great tool, but it runs on Windows. Winhance Portable lets you pre
 - **Windows setup**: edition and product key, first-run screens, accounts, disk partitioning, computer name, your own installers and PowerShell scripts.
 - **Presets** for one category or for all of them: **Winhance recommended** or **Windows default**.
 - **Import** a `.winhance`, `.xml`, `.bat` or `.ps1` file to continue from it: the page detects the type by itself. For `.bat` and `.ps1`, only files made with WinHance Portable are supported, and they do not contain the options that only apply during Windows setup. Commands and scripts the page cannot display are kept, and you can untick the ones you do not want.
-- **Contradiction check**: before the download, the page looks for choices that work against each other, such as removing Edge while no other browser is ticked. It lists them in one window, and you choose which ones to fix.
+- **Contradiction check**: when you tap **Download**, before you choose a format, the page looks for choices that work against each other, such as removing Edge while no other browser is ticked. It lists them in one window: tick the ones to fix, then tap **Continue**.
 - **Profiles**: save several configurations in your browser.
 - **French and English interface**, chosen from the device language.
 - **Light and dark themes** that follow the system setting.
@@ -60,7 +60,7 @@ Winhance is a great tool, but it runs on Windows. Winhance Portable lets you pre
    - **Windows features**: choose **Unchanged**, **Turn on** or **Remove** from the list.
    - **External software**: checked = installed, unchecked = nothing is installed.
    - **Settings**: use the switch, or pick an option from the list. A blue marker shows what you changed.
-4. Open the **Menu**, tap **Download** and choose a format:
+4. Open the **Menu** and tap **Download**. If the page finds contradictions, tick the ones to fix. Then choose a format:
 
 | File | When to use it | How |
 | --- | --- | --- |

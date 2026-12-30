@@ -46,7 +46,7 @@ Winhance est un excellent outil, mais il fonctionne sous Windows. Winhance Porta
 - **Installation de Windows** : édition et clé de produit, écrans de première configuration, comptes, partitionnement du disque, nom de l'ordinateur, vos propres installateurs et scripts PowerShell.
 - **Préréglages** pour une catégorie ou pour toutes : **Recommandé Winhance** ou **Défaut Windows**.
 - **Import** d'un fichier `.winhance`, `.xml`, `.bat` ou `.ps1` pour repartir de celui-ci : la page reconnaît le type toute seule. Pour les `.bat` et `.ps1`, seuls ceux créés avec WinHance Portable sont pris en charge, et ils ne contiennent pas les options propres à l'installation de Windows. Les commandes et scripts que la page ne sait pas afficher sont conservés, et vous pouvez décocher ceux dont vous ne voulez pas.
-- **Détection des contradictions** : avant le téléchargement, la page cherche les choix qui se gênent, comme retirer Edge alors qu'aucun autre navigateur n'est coché. Elle les liste dans une seule fenêtre, et vous choisissez ceux à corriger.
+- **Détection des contradictions** : quand vous touchez **Télécharger**, avant le choix du format, la page cherche les choix qui se gênent, comme retirer Edge alors qu'aucun autre navigateur n'est coché. Elle les liste dans une seule fenêtre : cochez ceux à corriger, puis touchez **Continuer**.
 - **Profils** : enregistrez plusieurs configurations dans votre navigateur.
 - **Interface en français et en anglais**, choisie selon la langue de l'appareil.
 - **Thèmes clair et sombre** qui suivent le réglage du système.
@@ -60,7 +60,7 @@ Winhance est un excellent outil, mais il fonctionne sous Windows. Winhance Porta
    - **Fonctionnalités de Windows** : choisissez **Inchangé**, **Activer** ou **Retirer** dans la liste.
    - **Logiciels externes** : coché = installé, décoché = rien n'est installé.
    - **Réglages** : utilisez l'interrupteur ou choisissez une option dans la liste. Un repère bleu signale ce que vous avez modifié.
-4. Ouvrez le **Menu**, touchez **Télécharger** et choisissez un format :
+4. Ouvrez le **Menu** et touchez **Télécharger**. Si la page trouve des contradictions, cochez celles à corriger. Choisissez ensuite un format :
 
 | Fichier | Quand l'utiliser | Comment |
 | --- | --- | --- |
