@@ -46,6 +46,7 @@ Winhance est un excellent outil, mais il fonctionne sous Windows. Winhance Porta
 - **Installation de Windows** : édition et clé de produit, écrans de première configuration, comptes, partitionnement du disque, nom de l'ordinateur, vos propres installateurs et scripts PowerShell.
 - **Préréglages** pour une catégorie ou pour toutes : **Recommandé Winhance** ou **Défaut Windows**.
 - **Import** d'un fichier `.winhance`, `.xml`, `.bat` ou `.ps1` pour repartir de celui-ci : la page reconnaît le type toute seule. Pour les `.bat` et `.ps1`, seuls ceux créés avec WinHance Portable sont pris en charge, et ils ne contiennent pas les options propres à l'installation de Windows. Les commandes et scripts que la page ne sait pas afficher sont conservés, et vous pouvez décocher ceux dont vous ne voulez pas.
+- **Détection des contradictions** : avant le téléchargement, la page cherche les choix qui se gênent, comme retirer Edge alors qu'aucun autre navigateur n'est coché. Elle les liste dans une seule fenêtre, et vous choisissez ceux à corriger.
 - **Profils** : enregistrez plusieurs configurations dans votre navigateur.
 - **Interface en français et en anglais**, choisie selon la langue de l'appareil.
 - **Thèmes clair et sombre** qui suivent le réglage du système.
@@ -91,7 +92,8 @@ Les fichiers `.bat` et `.ps1` demandent les droits d'administrateur et une confi
 - **Défaut Windows** retire vos choix du fichier. Sur un PC déjà modifié, les fichiers `.bat` et `.ps1` ne remettent donc pas les valeurs d'origine.
 - Par défaut, le XML sélectionne Windows Famille avec une clé générique, qui n'active pas Windows, et accepte le contrat de licence. Les deux se changent dans **Installer**.
 - Les réglages utilisateur (HKCU) s'appliquent au **premier compte qui se connecte**, ou au compte qui lance le script.
-- L'installation des logiciels externes demande une connexion Internet et App Installer (`winget`). La page vous prévient si vous l'avez retiré.
+- L'installation des logiciels externes demande une connexion Internet et App Installer (`winget`). Si vous l'avez retiré, la page vous propose de le conserver.
+- La détection des contradictions ne connaît que les cas prévus dans la page, et elle ne lit pas vos propres scripts.
 
 ## Crédits
 

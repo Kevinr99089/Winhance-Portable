@@ -46,6 +46,7 @@ Winhance is a great tool, but it runs on Windows. Winhance Portable lets you pre
 - **Windows setup**: edition and product key, first-run screens, accounts, disk partitioning, computer name, your own installers and PowerShell scripts.
 - **Presets** for one category or for all of them: **Winhance recommended** or **Windows default**.
 - **Import** a `.winhance`, `.xml`, `.bat` or `.ps1` file to continue from it: the page detects the type by itself. For `.bat` and `.ps1`, only files made with WinHance Portable are supported, and they do not contain the options that only apply during Windows setup. Commands and scripts the page cannot display are kept, and you can untick the ones you do not want.
+- **Contradiction check**: before the download, the page looks for choices that work against each other, such as removing Edge while no other browser is ticked. It lists them in one window, and you choose which ones to fix.
 - **Profiles**: save several configurations in your browser.
 - **French and English interface**, chosen from the device language.
 - **Light and dark themes** that follow the system setting.
@@ -91,7 +92,8 @@ The `.bat` and `.ps1` files ask for administrator rights and a confirmation. The
 - **Windows default** removes your choices from the file. On a PC that was already modified, the `.bat` and `.ps1` files therefore do not restore the original values.
 - By default, the XML selects Windows Home with a generic key, which does not activate Windows, and accepts the license agreement. Both can be changed in **Setup**.
 - User settings (HKCU) apply to the **first account that signs in**, or to the account that runs the script.
-- Installing external software requires an internet connection and App Installer (`winget`). The page warns you if you removed it.
+- Installing external software requires an internet connection and App Installer (`winget`). If you removed it, the page offers to keep it.
+- The contradiction check only knows the cases built into the page, and it does not read your own scripts.
 
 ## Credits
 
