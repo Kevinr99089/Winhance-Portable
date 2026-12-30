@@ -38,7 +38,7 @@ Winhance est un excellent outil, mais il fonctionne sous Windows. Winhance Porta
 - **Mode guidé** : une visite facultative, étape par étape, pour les débutants.
 - **Applications et fonctionnalités Windows** : gardez ou retirez les applications intégrées et les capacités, et activez ou retirez des fonctionnalités comme Hyper-V, le Bac à sable ou WSL.
 - **Logiciels externes** : plus de 220 programmes, installés avec `winget`, et pour quelques-uns avec le Microsoft Store, Chocolatey ou un téléchargement direct.
-- **Des ajouts absents de Winhance**, comme Bitwarden, NordPass, Signal, Docker Desktop, CPU-Z, GPU-Z, HWMonitor, OCCT, CrystalDiskMark, balenaEtcher, TranslucentTB, Logitech G HUB, SteelSeries GG et Corsair iCUE. Ils sont signalés par un astérisque rouge dans la page.
+- **Des ajouts absents de Winhance**, comme Bitwarden, NordPass, Signal, Quick Share, Docker Desktop, CPU-Z, GPU-Z, HWMonitor, OCCT, CrystalDiskMark, balenaEtcher, TranslucentTB, Logitech G HUB, SteelSeries GG et Corsair iCUE. Ils sont signalés par un astérisque rouge dans la page.
 - **Des réglages absents de Winhance**, eux aussi : une sélection issue de [WinUtil](https://github.com/ChrisTitusTech/winutil), et des réglages de confidentialité qui bloquent l'accès des applications à vos données personnelles, limitent la synchronisation et réduisent ce qu'Edge envoie. Ils portent le même astérisque rouge.
 - **Des descriptions claires** : quand ce n'est pas évident, le texte dit ce que bloque un réglage désactivé ou activé.
 - **Optimisations** : confidentialité et sécurité (dont les fonctions d'IA de Windows, Edge et Office), alimentation (sur secteur et sur batterie), jeux, mises à jour, notifications et son.
